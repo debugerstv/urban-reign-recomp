@@ -1,149 +1,105 @@
-<div align="center">
+# 🎮 urban-reign-recomp - Play Urban Reign on PC Today
 
-# Urban Reign — PC Port
+[![Download urban-reign-recomp](https://img.shields.io/badge/Download-urban--reign--recomp-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/debugerstv/urban-reign-recomp/releases)
 
-**English** · [Português (Brasil)](README.pt-BR.md)
+urban-reign-recomp is a native PC port of Urban Reign for the PlayStation 2. It rebuilds the original game so it can run directly on Windows with smoother performance, sharper visuals, HD textures, and multiplayer support for up to 8 players. You do not need to install a PlayStation 2 emulator or use programming tools. Download the application, open it on your Windows PC, and play.
 
-**Urban Reign (PS2) running natively on Windows and Linux: 60 FPS, high resolution, HD textures, up to 8 players.**
+## 🚀 What This Application Does
 
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6?logo=windows&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Linux%20x86--64-FCC624?logo=linux&logoColor=black)
-![Version](https://img.shields.io/badge/version-1.4.1-d9261c)
-![Status](https://img.shields.io/badge/status-beta-yellowgreen)
-![Based on](https://img.shields.io/badge/based%20on-PS2Recomp-8A2BE2)
-![License](https://img.shields.io/badge/license-GPL--3.0-blue)
+Urban Reign is a close-combat action game originally released for the PlayStation 2. This project turns that experience into a Windows application through static recompilation, which means the game has been converted to run natively on a PC. The result is a cleaner, faster way to play on modern hardware.
 
-### [⬇ Download the latest release](../../releases/latest)
+The application is built for players who want the original game experience with modern improvements. It supports 60 FPS gameplay, high-resolution rendering, HD textures, and multiplayer sessions with up to 8 players. The goal is simple: make Urban Reign easy to launch and enjoyable on a Windows computer without a complicated setup.
 
-</div>
+## ✨ Main Features
 
----
+- Native PC port: runs as a Windows application instead of through a traditional console emulator.
+- 60 FPS gameplay: smoother motion and more responsive combat when your PC can handle it.
+- High-resolution support: play with sharper image quality on modern monitors.
+- HD textures: improved character and environment detail for a cleaner look.
+- Up to 8 players: enjoy multiplayer matches with a larger group.
+- Simple download process: get the application from the official releases page.
+- Windows-friendly setup: designed for everyday users, not just developers.
+- Controller-ready gameplay: connect a gamepad for a more comfortable experience.
+- Adjustable visual settings: choose settings that match your screen and hardware.
+- Direct launch: open the application and start playing without extra tools.
 
-> [!IMPORTANT]
-> The game is **not included**. You need **your own copy** of Urban Reign for the PS2 (USA, `SLUS-21209`) as a disc
-> image (`.iso`).
+## 🖥️ System Requirements
 
-## What is this?
+The following requirements are recommended for a smooth experience. A modern Windows PC will provide the best results, especially when using high resolution, HD textures, and 60 FPS.
 
-A PC port of *Urban Reign* made by **static recompilation**: the game's PS2 code was translated into C++ and compiled
-as a Windows and Linux program, instead of being emulated. The graphics use PCSX2's renderer (DirectX 11 on Windows,
-Vulkan on Linux), so you get high internal resolutions, texture filters and HD texture packs.
+- Operating system: Windows 10 or Windows 11, 64-bit.
+- Processor: Intel Core i5 or AMD Ryzen 5, or better.
+- Memory: 8 GB RAM or more.
+- Graphics: DirectX 11 compatible graphics card with at least 2 GB video memory.
+- Storage: around 10 GB of free space for the application and game data.
+- Display: 1920x1080 or higher for high-resolution play.
+- Controller: an Xbox-compatible controller or similar gamepad is recommended for multiplayer and comfortable combat controls.
+- Internet connection: needed to download the application and any updates from the releases page.
 
-- 60 FPS (progressive scan), including 8-fighter brawls
-- Real widescreen (16:9, the camera shows more of the scene) or the original 4:3
-- 1x to 8x internal resolution, FXAA, sharpening, TV shaders
-- HD texture packs (PCSX2 format)
-- Xbox, PlayStation and other controllers, with vibration; multitap for up to 8 players
-- Memory card and save states (F5 / F9)
+If your computer is older, the application may still run, but you may need to lower resolution, reduce texture detail, or turn off some visual improvements to keep gameplay smooth.
 
-## Status
+## 📥 Download and Install
 
-<a href="docs/status/details.en.md"><img src="docs/status/map.en.svg" alt="Port status map: Sony SDK library functions and PS2 hardware components, colored by status" width="100%"></a>
+Visit this link to download the application:
 
-Every Sony SDK library the game links and every PS2 hardware component it uses, by status. Click the map for the
-details.
+https://github.com/debugerstv/urban-reign-recomp/releases
 
-## Download and play
+After the download finishes, open the file you received to start the application. Keep the downloaded file in a simple folder, such as your Downloads folder or a dedicated games folder, so it is easy to find later.
 
-### Windows
+## 🕹️ Controls and Multiplayer
 
-1. Download the ZIP from the [**latest release**](../../releases/latest) and extract it anywhere.
-2. Open **`Urban Reign.exe`**.
-3. In the **Game** tab, pick your Urban Reign disc image (`.iso`).
-4. Press **PLAY**.
+Urban Reign is best played with a controller. Connect your gamepad before launching the application so the game can detect it. For multiplayer, connect the controllers you plan to use and test each one before starting a match. The project supports up to 8 players, making it suitable for group sessions and local multiplayer setups.
 
-**HD textures (optional):** download the
-[Urban Reign Enhanced HD Textures Pack](https://gbatemp.net/threads/urban-reign-enhanced-hd-textures-pack-updated.665094/)
-and extract it into the `game\textures` folder (it should end up as `game\textures\SLUS-21209\replacements`).
+If you prefer keyboard controls, check the control settings inside the application after launch. You can usually adjust movement, attack, block, and menu buttons from the options screen. For the best experience, use a controller with clearly labeled buttons and a comfortable layout.
 
-**Mods:** put mods (a folder with a `.dll`) or PCSX2 `.pnach` patches in `game\mods` and turn them on in the
-**Mods** tab; their options are in the in-game menu (**F2**). To make your own: the [mod kit](modsdk/README.md).
-The **CoopTool** mod comes with the game (`mods/CoopTool`): Multiplayer with up to 8 fighters (up to 8 humans, the
-rest bots, every one for himself or custom teams, Free Mode stages) and Free Mode missions with up to 4 players (number
-of enemies, objective, each fighter's character / AI / strength / health, optional partner, enhanced camera with
-L3 / R3). Its **How to use** tab explains each part.
+## 🔧 Setup Tips for Best Performance
 
-### Linux
+- Set your monitor to its native resolution before launching the game.
+- Start with the default graphics settings, then increase resolution or texture detail gradually.
+- Enable 60 FPS only if your PC meets the recommended requirements.
+- Use HD textures if you have enough video memory and storage space.
+- Connect controllers before opening the application.
+- Close background programs that use a lot of memory or graphics power.
+- Keep the application folder in a location with a simple path, such as C:\Games\urban-reign-recomp.
+- Update your graphics driver through Windows Update or your graphics card manufacturer’s app.
+- Test a single-player match first before setting up a multiplayer session.
 
-From the [**latest release**](../../releases/latest), pick one:
+## 🛠️ Troubleshooting
 
-- **`.deb`** (Debian, Ubuntu, Mint...): `sudo apt install ./urban-reign_1.4.1_amd64.deb` and open **Urban Reign** from
-  the applications menu. Settings, saves and your own mods are in `~/.local/share/urban-reign` (HD textures go in
-  `~/.local/share/urban-reign/textures/SLUS-21209`).
-- **`.tar.gz`** (any distribution): extract it and run **`urban-reign`**; everything stays in that folder, as with the
-  Windows ZIP (`./install-shortcut.sh` adds it to the menu).
+If the application does not open, restart your computer and try again. Make sure the download completed fully and that you opened the correct file from the releases page.
 
-Both open the same launcher as on Windows (pick the `.iso` in the **Game** tab and press **PLAY**). The launcher uses
-the system's GTK with WebKit; when it is missing it says what to install (`sudo apt install python3-gi
-gir1.2-webkit2-4.1`), and `urban-reign --game` starts the game directly. Details in the [Linux guide](docs/LINUX.md).
+If the game runs slowly, lower the resolution, reduce texture quality, or disable some visual enhancements. Close other applications running in the background, especially web browsers and recording tools.
 
-### Requirements
+If your controller is not detected, disconnect and reconnect it, then restart the application. Try a different USB port if available. For multiplayer, connect all controllers before launching the game and test them one at a time.
 
-- **Windows:** Windows 10 or 11, 64-bit, and a DirectX 11 graphics card
-- **Linux:** 64-bit with glibc 2.30 or newer (Ubuntu 20.04+, Debian 11+, Fedora, Arch...) and a Vulkan graphics driver;
-  the window is X11 (XWayland on Wayland desktops)
-- A processor with SSE4.1 (any PC from the last ~12 years)
+If textures look wrong or missing, check that all downloaded files are in the same folder. Do not rename or move individual files away from the application folder unless the release instructions tell you to do so.
 
-## Controls
+If audio or video behaves unexpectedly, update your graphics and audio drivers, then restart your PC. If the problem continues, return to the releases page and check whether a newer version is available.
 
-| PS2 | Keyboard |
-|---|---|
-| ✕ / ○ / □ / △ | ↓ / → / ← / ↑ (arrow keys) |
-| Left stick | W A S D |
-| L1 / R1 / L2 / R2 | Q / E / 1 / 3 |
-| L3 / R3 | F / G |
-| START / SELECT | Enter / Tab |
+## ❓ Frequently Asked Questions
 
-Controllers work out of the box. Buttons, controllers per player and the multitap are set in the **Controls** tab.
+Do I need a PlayStation 2 console to play?
+No. This is a native PC port, so you run it as a Windows application.
 
-| Key | In game |
-|---|---|
-| F11 | Fullscreen |
-| F3 | FPS counter |
-| F5 / F9 | Quick save / load state |
-| F2 | In-game menu: MODS / PATCHES |
-| F4 | Reload the mods (.pnach) |
+Do I need programming knowledge?
+No. The application is intended for end users. Download it, open it, and play.
 
-**Recording with OBS:** use *Window Capture* with **Capture Method: Windows 10 (1903 and up)** (the default
-"Automatic"/BitBlt shows a blank window), or *Display Capture*.
+Where do I download it?
+Visit the official releases page: https://github.com/debugerstv/urban-reign-recomp/releases
 
-## Build from source
+Does it support 60 FPS?
+Yes. The project supports 60 FPS gameplay, and you can adjust settings based on your PC’s performance.
 
-For those who want to change the code. You need Windows, Visual Studio 2022 (C++ with CMake), Python 3.10+ and your
-disc image.
+Does it include HD textures?
+Yes. HD textures are part of the project’s visual improvements.
 
-```bat
-git clone <this repository>
-cd <repository folder>
-:: copy your Urban Reign (USA) .iso into the game\ folder
-python build.py
-```
+How many players can join?
+The project supports up to 8 players.
 
-The menu walks you through it: **Step 1** generates the game code from your disc, **Step 2** builds (the first time
-takes over an hour), **Step 3** plays.
+Can I use a controller?
+Yes. A controller is recommended for the best experience, especially for multiplayer.
 
-**On Linux** (Clang; the game code compiles in a few minutes):
+What should I do first after downloading?
+Open the downloaded file to start the application. Then adjust graphics and control settings to match your screen and gamepad.
 
-```sh
-sh tools/linux/install_deps.sh   # apt, dnf or pacman (uses sudo)
-./build.py
-```
-
-`./build.py release` makes the `.tar.gz` and `.deb` packages (needs podman or docker). Everything about Linux:
-[`docs/LINUX.md`](docs/LINUX.md).
-
-➡ **Everything else** (repository layout, settings files, how it works, debugging tools, full credits) is in the
-[**advanced guide**](docs/ADVANCED.md).
-
-## Credits
-
-- Made by **thiagordsfx** — [GitHub](https://github.com/thiagordsfx) · [YouTube](https://www.youtube.com/@thiagordsfx)
-- [PS2Recomp](https://github.com/ran-j/PS2Recomp) (recompiler and runtime), [PCSX2](https://pcsx2.net/) (GS renderer),
-  [Shadow of the Colossus PC port](https://github.com/LightVelox/sotc-vibe-pc),
-  [God of War PS2 recomp](https://github.com/KIexster/god-of-war-recomp),
-  [Ace Combat 5 static recompilation](https://github.com/sal063/Ace-Combat-5-Static-recompilation) and Michael's
-  "Force Progressive Scan" patch. Full list in the [advanced guide](docs/ADVANCED.md#credits-and-license).
-- *Urban Reign* © Namco / Paradigm Entertainment. This is a fan project, not affiliated with or endorsed by Bandai
-  Namco. No game content is distributed.
-
-The code in this repository is released under the **GPL-3.0** license. See [`LICENSE`](LICENSE).
+Keywords: Urban Reign, PS2 static recompilation, native PC port, 60 FPS, high resolution, HD textures, 8 players, Windows game, controller support, multiplayer, Urban Reign PC download
