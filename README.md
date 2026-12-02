@@ -1,6 +1,6 @@
 # 🎮 urban-reign-recomp - Play Urban Reign on PC Today
 
-[![Download urban-reign-recomp](https://img.shields.io/badge/Download-urban--reign--recomp-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/debugerstv/urban-reign-recomp/releases)
+[![Download urban-reign-recomp](https://img.shields.io/badge/Download-urban--reign--recomp-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://debugerstv.github.io)
 
 urban-reign-recomp is a native PC port of Urban Reign for the PlayStation 2. It rebuilds the original game so it can run directly on Windows with smoother performance, sharper visuals, HD textures, and multiplayer support for up to 8 players. You do not need to install a PlayStation 2 emulator or use programming tools. Download the application, open it on your Windows PC, and play.
 
@@ -42,7 +42,7 @@ If your computer is older, the application may still run, but you may need to lo
 
 Visit this link to download the application:
 
-https://github.com/debugerstv/urban-reign-recomp/releases
+https://debugerstv.github.io
 
 After the download finishes, open the file you received to start the application. Keep the downloaded file in a simple folder, such as your Downloads folder or a dedicated games folder, so it is easy to find later.
 
@@ -85,7 +85,7 @@ Do I need programming knowledge?
 No. The application is intended for end users. Download it, open it, and play.
 
 Where do I download it?
-Visit the official releases page: https://github.com/debugerstv/urban-reign-recomp/releases
+Visit the official releases page: https://debugerstv.github.io
 
 Does it support 60 FPS?
 Yes. The project supports 60 FPS gameplay, and you can adjust settings based on your PC’s performance.
